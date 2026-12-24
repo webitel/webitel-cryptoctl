@@ -16,6 +16,7 @@ func init() {
 		wcrypto.CallCenter,
 		wcrypto.Email,
 		wcrypto.KB,
+		wcrypto.IMAccount,
 	} {
 		schema.Register(c)
 	}

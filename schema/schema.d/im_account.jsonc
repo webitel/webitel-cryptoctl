@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "units": {
+    "im_account.app": {
+      "fields": {
+        "config": {
+          "nested": [
+            { "path": ["service", "push_service", "web_push", "private_key"] }
+          ]
+        }
+      }
+    }
+  }
+}

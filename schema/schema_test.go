@@ -36,6 +36,7 @@ var configs = map[string]*cryptoschema.Config{
 	"call_center": schema.CallCenter,
 	"email":       schema.Email,
 	"kb":          schema.KB,
+	"im_account":  schema.IMAccount,
 }
 
 func TestUnitsDisjoint(t *testing.T) {
