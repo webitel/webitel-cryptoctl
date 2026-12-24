@@ -17,6 +17,8 @@ var (
 	emailJSON string
 	//go:embed schema.d/kb.jsonc
 	kbJSON string
+	//go:embed schema.d/im_account.jsonc
+	imAccountJSON string
 )
 
 var (
@@ -30,4 +32,6 @@ var (
 	Email = cryptoschema.MustParseConfig(emailJSON)
 	// KB is the schema of the kb.* tables (webitel-kb, dev only).
 	KB = cryptoschema.MustParseConfig(kbJSON)
+	// IMAccount is the schema of the im_account.* tables (im-account-service).
+	IMAccount = cryptoschema.MustParseConfig(imAccountJSON)
 )
